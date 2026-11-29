@@ -117,3 +117,5 @@ Si tienes presencia legal, revisa el Mercado durante la inscripción abierta y c
 **Sigue leyendo:** [cómo reducir o negociar una factura médica](/como-reducir-o-negociar-facturas-medicas/).
 
 **Sigue leyendo:** si eliges un plan con deducible alto, aprovecha [la cuenta de ahorro para la salud (HSA)](/cuenta-de-ahorro-para-la-salud-hsa-como-funciona/).
+
+Sigue leyendo: [cuánto pagarás de verdad con tu seguro](/deducible-coaseguro-y-maximo-de-bolsillo-cuanto-pagaras/): deducible, coaseguro y máximo de bolsillo con ejemplos.
