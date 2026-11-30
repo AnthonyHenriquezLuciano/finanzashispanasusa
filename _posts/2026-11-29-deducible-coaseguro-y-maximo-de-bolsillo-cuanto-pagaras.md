@@ -3,7 +3,7 @@ title: "Deducible, coaseguro y máximo de bolsillo: cuánto pagarás de verdad"
 description: "Cómo calcular lo que te toca pagar de una factura médica con tu seguro, paso a paso: deducible, coaseguro, copagos y máximo de bolsillo, con tres ejemplos y la protección contra facturas sorpresa."
 date: 2026-11-29 07:00:00 -0400
 category: Ahorro
-herramienta: emergencia
+herramienta: gastos-medicos
 keywords: [que es el deducible del seguro medico, coaseguro ejemplo, maximo de bolsillo seguro medico, cuanto pagare con mi seguro, factura medica sorpresa]
 resumen:
 - "Primero pagas el **deducible**; después compartes el costo con el seguro según tu **coaseguro**."
@@ -53,7 +53,7 @@ En el tercer caso, la cuenta sin tope daría $9,600, pero el máximo de bolsillo
 3. **Multiplica el resto por tu coaseguro.**
 4. **Suma y compara con lo que te falta para el máximo de bolsillo:** pagas lo menor.
 
-Ten ese máximo como meta de tu fondo de emergencia; la calculadora de fondo de emergencia de esta página te ayuda a armarlo. Si ya te llegó una factura alta, revisa [cómo reducir o negociar facturas médicas](/como-reducir-o-negociar-facturas-medicas/).
+Calcula tu caso con la calculadora de esta página y ten el máximo de bolsillo como meta de tu fondo de emergencia. Si ya te llegó una factura alta, revisa [cómo reducir o negociar facturas médicas](/como-reducir-o-negociar-facturas-medicas/).
 
 ## Dentro y fuera de la red
 

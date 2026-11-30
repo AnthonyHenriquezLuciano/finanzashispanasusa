@@ -58,3 +58,8 @@
   titulo: Calculadora ¿cobrar o mover tu 401(k)?
   corto: Cuánto pierdes en impuestos y multa si cobras tu 401(k) al dejar un empleo.
   icono: "⤳"
+- slug: calculadora-gastos-medicos-seguro
+  include: gastos-medicos
+  titulo: Calculadora de gastos médicos con seguro
+  corto: Cuánto te toca pagar de una factura según tu deducible, coaseguro y máximo.
+  icono: "✚"

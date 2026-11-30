@@ -113,6 +113,12 @@ El costo de cobrarlo suma el impuesto federal (saldo × tu tramo), el impuesto e
 
 **No incluye** el cambio de tramo por sumar el retiro a tu ingreso, otras excepciones a la multa ni las reglas propias del dinero Roth. La regla de los 55 se aplica de forma simplificada a cualquier edad de 55 o más. [Abrir calculadora cobrar o mover tu 401(k)](/herramientas/calculadora-cobrar-o-mover-401k/). Fuente: [IRS, tema 413](https://www.irs.gov/taxtopics/tc413).
 
+## 13. Gastos médicos con seguro
+
+Primero se cobra el deducible pendiente (deducible anual menos lo ya pagado), hasta el monto de la factura. Al resto se le aplica el coaseguro. La suma se limita a lo que falta para el máximo de bolsillo (máximo menos lo ya pagado). Ejemplo: factura de $12,000, deducible de $2,000, coaseguro de 20 % y máximo de $6,000, sin pagos previos: pagas $4,000 y el seguro $8,000. Con una factura de $40,000 la cuenta daría $9,600, pero el tope la deja en $6,000.
+
+**No incluye** copagos, prima, servicios fuera de la red, servicios no cubiertos ni deducibles por familia. Usa el monto permitido que aparece en la explicación de beneficios (EOB), no el precio facturado. [Abrir calculadora de gastos médicos](/herramientas/calculadora-gastos-medicos-seguro/). Fuente: [HealthCare.gov, glosario](https://www.healthcare.gov/es/glossary/).
+
 ## Cómo detectar un resultado sospechoso
 
 1. Revisa si usaste dólares, porcentajes anuales o moneda local correctamente.

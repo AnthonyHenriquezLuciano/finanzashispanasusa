@@ -257,6 +257,22 @@
       });
     },
 
+    gastosmedicos: function (root) {
+      bind(root, function () {
+        var fac = val(root, "factura"), ded = val(root, "deducible"), yd = val(root, "yadeduc"), co = val(root, "coaseguro") / 100, mx = val(root, "maximo"), ym = val(root, "yamax"), out = $(root, '[data-out="veredicto"]');
+        if (!fac) { out.textContent = "Escribe el monto de la factura."; return; }
+        var dedPend = Math.max(0, ded - yd), parteDed = Math.min(fac, dedPend), parteCo = (fac - parteDed) * co, sinTope = parteDed + parteCo;
+        var restante = mx ? Math.max(0, mx - ym) : Infinity, tu = Math.min(sinTope, restante), seguro = fac - tu, falta = mx ? Math.max(0, restante - tu) : 0;
+        $(root, '[data-out="tu"]').textContent = usd.format(tu);
+        $(root, '[data-out="seguro"]').textContent = usd.format(seguro);
+        $(root, '[data-out="falta"]').textContent = mx ? usd.format(falta) : "—";
+        var filas = [["Deducible que te faltaba", parteDed], ["Coaseguro sobre el resto", parteCo], ["Total sin tope", sinTope], ["<b>Tu parte con el tope del máximo</b>", tu]];
+        $(root, '[data-out="tabla"]').innerHTML = filas.map(function (r) { return "<tr><td>" + r[0] + "</td><td>" + usd.format(r[1]) + "</td></tr>"; }).join("");
+        out.innerHTML = (sinTope > tu ? "El máximo de bolsillo te protege: sin él pagarías " + usd.format(sinTope) + ". " : "") + (falta === 0 && mx ? "Con esta factura llegas al máximo del año: los demás servicios cubiertos dentro de la red te costarían $0 hasta que se reinicie el plan. " : "") + "Calculado sobre el monto permitido por tu seguro y servicios dentro de la red; los copagos y la prima van aparte.";
+        track("gastosmedicos");
+      });
+    },
+
     hipoteca: function (root) {
       bind(root, function () {
         var ing = val(root, "ingreso"), deu = val(root, "deudas"), eng = val(root, "enganche"), tasa = val(root, "tasa"), n = val(root, "plazo") * 12, dti = val(root, "tipo") / 100, tax = val(root, "tax") / 100;

@@ -1,0 +1,18 @@
+<section class="tool" data-tool="gastosmedicos" aria-labelledby="t-gm">
+  <header class="tool-h"><p class="tool-tag">Calculadora</p><h2 id="t-gm" class="tool-title">¿Cuánto pagarás de una factura médica?</h2><p>Escribe los números de tu plan y calcula tu parte antes de que llegue la cuenta.</p></header>
+  <div class="tool-grid">
+    <label>Monto permitido de la factura (USD)<input name="factura" inputmode="decimal" value="12000"></label>
+    <label>Deducible anual (USD)<input name="deducible" inputmode="decimal" value="2000"></label>
+    <label>Deducible ya pagado este año (USD)<input name="yadeduc" inputmode="decimal" value="0"></label>
+    <label>Coaseguro (%)<input name="coaseguro" inputmode="decimal" value="20"></label>
+    <label>Máximo de bolsillo anual (USD)<input name="maximo" inputmode="decimal" value="6000"></label>
+    <label>Ya pagado hacia el máximo (USD)<input name="yamax" inputmode="decimal" value="0"></label>
+  </div>
+  <div class="pl-sum">
+    <div><span>Tú pagas</span><b data-out="tu">—</b></div>
+    <div><span>Paga el seguro</span><b data-out="seguro">—</b></div>
+    <div><span>Te falta para el máximo</span><b data-out="falta">—</b></div>
+  </div>
+  <table class="pl-tab"><thead><tr><th>Paso</th><th>Monto</th></tr></thead><tbody data-out="tabla"></tbody></table>
+  <p class="tool-result" data-out="veredicto" aria-live="polite"></p>
+</section>

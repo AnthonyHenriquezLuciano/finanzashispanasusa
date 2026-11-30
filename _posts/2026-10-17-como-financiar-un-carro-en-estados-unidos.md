@@ -97,3 +97,5 @@ Compara el **APR, importe total financiado, plazo, cargos y suma de pagos**, no 
 **Sigue leyendo:** si ya tienes el préstamo y tu crédito mejoró, revisa [cuándo conviene refinanciar el préstamo del carro](/refinanciar-prestamo-de-carro-cuando-conviene/).
 
 **Sigue leyendo:** si te ofrecen dinero rápido a cambio del título de tu vehículo, revisa antes [cuánto cuesta un title loan](/prestamo-con-titulo-de-carro-title-loan-riesgos/).
+
+Sigue leyendo: [cuánto cuesta tener un carro al mes](/cuanto-cuesta-tener-un-carro-al-mes/), con todos los gastos sumados.

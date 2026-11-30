@@ -108,3 +108,5 @@ En algunos estados el impuesto sobre la venta en una compra a particular se paga
 Un carro usado barato puede salir caro si no lo revisas. Lee la Guía del Comprador, busca el VIN en las fuentes gratuitas, págale a tu mecánico y suma impuestos y cargos antes de comparar precios. Y si vas a financiarlo, llega con tu préstamo aprobado.
 
 **Sigue leyendo:** si financias con poco enganche, revisa por qué el seguro GAP importa en [qué hacer después de un choque](/que-hacer-despues-de-un-choque-seguro-y-reclamacion/).
+
+Sigue leyendo: [el costo real de tener carro al mes](/cuanto-cuesta-tener-un-carro-al-mes/) antes de decidir cuánto gastar.
