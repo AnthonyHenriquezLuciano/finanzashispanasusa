@@ -76,3 +76,5 @@ Si cada año quedas apenas por debajo de la estándar, puedes **agrupar gastos**
 ## No olvides los créditos
 
 Las deducciones bajan el ingreso sobre el que pagas impuesto; los **créditos** restan directamente del impuesto. El crédito tributario por hijos o el EITC pueden valer mucho más que detallar: los explicamos en [crédito por hijos y EITC](/credito-tributario-por-hijos-y-eitc/). Y si el resultado cambia mucho lo que debes, ajusta tu retención con [cómo llenar el W-4](/como-llenar-w4-retencion-impuestos/).
+
+Sigue leyendo: [qué hacer antes del 31 de diciembre](/que-hacer-antes-del-31-de-diciembre-para-pagar-menos-impuestos/) para pagar menos impuestos este año.

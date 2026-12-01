@@ -143,3 +143,5 @@ Para organizar los impuestos de tu negocio durante el año:
 - [ip pin irs robo identidad impuestos](/ip-pin-irs-robo-identidad-impuestos/)
 
 **Sigue leyendo:** si manejas para una app, tu mayor ahorro está en [la deducción por millaje y cómo registrarla](/deduccion-por-millaje-conductores-y-repartidores/).
+
+Sigue leyendo: [los pasos de fin de año para pagar menos impuestos](/que-hacer-antes-del-31-de-diciembre-para-pagar-menos-impuestos/), con ejemplos para trabajadores independientes.
