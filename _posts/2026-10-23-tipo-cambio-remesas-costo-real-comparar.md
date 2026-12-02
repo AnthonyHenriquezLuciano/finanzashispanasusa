@@ -92,3 +92,5 @@ El Banco Mundial mide el costo de enviar $200 en su base **Remittance Prices Wor
 *Fuentes: [Banco Mundial — Remittance Prices Worldwide](https://remittanceprices.worldbank.org/), [CFPB — Remesas](https://www.consumerfinance.gov/es/). Tipos de cambio y comisiones del ejemplo ilustrativos.*
 
 **Sigue leyendo:** aplicamos este mismo método con quetzales en [enviar dinero a Guatemala](/enviar-dinero-a-guatemala-desde-estados-unidos/).
+
+Sigue leyendo: [la guía para enviar dinero a Honduras](/enviar-dinero-a-honduras-desde-estados-unidos/), con un ejemplo de tres opciones.

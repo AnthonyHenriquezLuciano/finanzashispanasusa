@@ -70,3 +70,5 @@ Por la regla de remesas de la Oficina para la Protección Financiera del Consumi
 ## Envíos más grandes
 
 Si vas a mandar dinero para construir o comprar un terreno, divide el pago en etapas, pide recibos a quien recibe el dinero en Guatemala y guarda comprobantes. Para montos grandes, pregunta a tu banco por una transferencia con tasa negociada: a partir de cierto monto, el wire puede volverse competitivo.
+
+Sigue leyendo: [cómo enviar dinero a Honduras](/enviar-dinero-a-honduras-desde-estados-unidos/) y comparar cuántos lempiras llegan.
