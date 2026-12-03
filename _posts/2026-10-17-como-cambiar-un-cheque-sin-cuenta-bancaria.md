@@ -79,3 +79,5 @@ Antes de cambiar un cheque sin cuenta, compara las tarifas y requisitos del banc
 ## Señales para identificar un cheque falso
 
 Que un cheque figure como **dinero disponible** no prueba que sea auténtico: el banco podría detectar el fraude más adelante. La [FTC detalla cómo reconocer estafas con cheques](https://consumer.ftc.gov/articles/how-spot-avoid-and-report-fake-check-scams). Nunca devuelvas una supuesta diferencia de un cheque a desconocidos mediante transferencia o tarjetas de regalo. El banco emisor **puede cobrar comisiones o rechazar el cambio a no clientes**: confirma antes de desplazarte.
+
+Sigue leyendo: [cómo volver a tener cuenta bancaria si te rechazaron por ChexSystems](/rechazado-por-chexsystems-como-abrir-una-cuenta-bancaria/).

@@ -105,3 +105,5 @@ Pide tu informe gratis en ChexSystems, paga o disputa lo que aparezca y busca un
 **Sigue leyendo:** [por qué pagar el hotel con débito puede causarte un sobregiro](/tarjeta-de-debito-o-de-credito-cual-usar/).
 
 **Sigue leyendo:** los pagos en cuotas de apps como Klarna o Afterpay también se cobran de tu cuenta; mira [cómo evitar que se crucen con tus otros pagos](/compra-ahora-paga-despues-klarna-afterpay-riesgos/).
+
+Sigue leyendo: [qué hacer si te rechazan por ChexSystems](/rechazado-por-chexsystems-como-abrir-una-cuenta-bancaria/) y cómo pedir tu reporte gratis.
