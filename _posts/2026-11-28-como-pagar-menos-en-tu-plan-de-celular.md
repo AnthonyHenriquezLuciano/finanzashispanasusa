@@ -62,3 +62,5 @@ Lifeline es un programa federal que da un descuento mensual en el servicio de te
 ## Revisa la factura cada año
 
 Las compañías suben precios o agregan cargos sin avisar mucho. Una vez al año, compara tu plan con dos alternativas y llama para pedir un descuento; si no te lo dan, cámbiate. Haz lo mismo con el internet y las suscripciones siguiendo el [plan de 30 días para reducir gastos](/reducir-gastos-mensuales-plan-30-dias/).
+
+Sigue leyendo: [otra forma de bajar gastos fijos: la factura de luz](/como-pagar-menos-en-la-factura-de-luz/).
