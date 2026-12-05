@@ -69,6 +69,8 @@ Tu empleador paga otro 7.65 % de FICA que no aparece descontado de tu cheque. Si
 4. **Descuentos que no autorizaste.**
 5. **YTD:** al final del año, los totales deben coincidir con tu W-2.
 
+Si en diciembre recibes un aguinaldo, mira si sale como línea aparte: de eso depende cuánto te retienen. Lo explicamos en [cuánto te descuentan de un bono de fin de año](/bono-de-fin-de-ano-cuanto-te-descuentan-de-impuestos/).
+
 ## Si encuentras un error
 
 Escríbele a recursos humanos o a tu supervisor con la fecha del cheque, la línea equivocada y lo que debería decir, y guarda una copia. Si no lo corrigen, puedes presentar una queja ante el departamento de trabajo de tu estado o la División de Horas y Salarios federal, sin importar tu estatus migratorio. La ley prohíbe que te despidan o castiguen por reclamar tu salario.

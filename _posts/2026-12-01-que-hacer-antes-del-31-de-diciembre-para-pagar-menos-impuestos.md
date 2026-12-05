@@ -35,7 +35,7 @@ Marta gana un sueldo W-2 y está en el tramo federal del 12 %; su estado cobra u
 | Impuesto estatal que deja de pagar (5 %) | $50 |
 | **Cuánto baja su cheque en realidad** | **$830** |
 
-Pide el cambio a recursos humanos cuanto antes: la nómina suele necesitar uno o dos ciclos para aplicarlo. Si tu empresa iguala aportes, revisa también [el match del 401(k)](/match-del-401k-cuanto-dinero-gratis-dejas-en-la-mesa/).
+Pide el cambio a recursos humanos cuanto antes: la nómina suele necesitar uno o dos ciclos para aplicarlo. Si tu empresa iguala aportes, revisa también [el match del 401(k)](/match-del-401k-cuanto-dinero-gratis-dejas-en-la-mesa/). Si te toca un aguinaldo, también puedes desviar parte de él al plan; mira los números en [cuánto te descuentan de un bono de fin de año](/bono-de-fin-de-ano-cuanto-te-descuentan-de-impuestos/).
 
 ### 2. Adelanta gastos de negocio que de todos modos necesitas
 
