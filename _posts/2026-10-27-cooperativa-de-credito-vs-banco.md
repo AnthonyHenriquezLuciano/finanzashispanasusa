@@ -80,6 +80,8 @@ La cooperativa le ahorra unos **$1,000** en intereses. Las tasas reales dependen
 4. **Abre la cuenta de ahorro de socio** con un depósito pequeño, a menudo de $5 a $25. Ese depósito es tu "parte" de la cooperativa.
 5. **Abre la cuenta de cheques** y pide la tarjeta de débito.
 
+No cierres tu banco actual el mismo día: primero mueve la nómina y los cobros automáticos. El orden está en [cómo cambiar de banco sin perder pagos](/como-cambiar-de-banco-sin-perder-pagos/).
+
 Si no tienes SSN, lee [cómo abrir una cuenta bancaria sin Seguro Social](/como-abrir-una-cuenta-bancaria-en-estados-unidos-sin-seguro-social/).
 
 ## Cuál elegir según tu situación

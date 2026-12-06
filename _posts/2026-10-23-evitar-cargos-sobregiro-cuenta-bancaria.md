@@ -99,6 +99,7 @@ Pide tu informe gratis en ChexSystems, paga o disputa lo que aparezca y busca un
 - Organiza tus fechas de pago con la calculadora de presupuesto de esta página.
 - Aprende a usar checking y savings juntas en [cuenta corriente vs. cuenta de ahorros](/cuenta-corriente-vs-cuenta-ahorros-estados-unidos/).
 - Automatiza tu colchón con [ahorro automático en cada cheque](/automatizar-ahorro-con-cada-cheque/).
+- Si tu banco sigue cobrándote de más, sigue el calendario para [cambiar de banco sin perder pagos](/como-cambiar-de-banco-sin-perder-pagos/).
 
 *Fuentes: [CFPB — Sobregiros](https://www.consumerfinance.gov/es/), Regulación E (12 CFR 1005.17). Los cargos varían por banco y cambian con frecuencia.*
 
