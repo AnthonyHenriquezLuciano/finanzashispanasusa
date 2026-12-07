@@ -3,7 +3,7 @@ title: "Bono de fin de año: cuánto te descuentan de impuestos y por qué"
 description: "Por qué tu bono de Navidad llega con menos dinero, cómo funciona la retención fija del 22 % del IRS, cuánto recuperas al declarar y cómo usar el bono a tu favor."
 date: 2026-12-05 07:00:00 -0400
 category: Impuestos
-herramienta: presupuesto
+herramienta: bono
 keywords: [bono de fin de año impuestos, cuánto le quitan a un bono, retención 22 por ciento bono, impuestos bono de navidad, bonus tax en español]
 resumen:
 - "El IRS permite al empleador retener un **22 % fijo** de impuesto federal sobre el bono, más Seguro Social y Medicare."
@@ -106,7 +106,7 @@ Un "bono" pagado a un contratista independiente no lleva ninguna retención. Te 
 
 ## Antes de decidir qué hacer con él
 
-1. Calcula el neto real con la tabla de Carmen y tu tasa estatal.
+1. Calcula tu neto exacto con la calculadora de bono de esta página: pon tu tramo, tu tasa estatal y lo que irá al 401(k).
 2. Separa lo que vuelve en el reembolso si estás en el 10 % o 12 %.
-3. Reparte el resto con la calculadora de presupuesto de esta página: deudas caras, ahorro, metas y algo para disfrutar.
+3. Reparte el resto con la [calculadora de presupuesto 50/30/20](/herramientas/calculadora-presupuesto-50-30-20/): deudas caras, ahorro, metas y algo para disfrutar.
 4. Si tienes plan 401(k), pregunta hoy mismo a Recursos Humanos si puedes desviar parte del bono.

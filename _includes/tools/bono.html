@@ -1,0 +1,16 @@
+<section class="tool" data-tool="bono" aria-labelledby="t-bono">
+  <header class="tool-h"><p class="tool-tag">Calculadora</p><h2 id="t-bono" class="tool-title">¿Cuánto te llega de tu bono?</h2><p>Calcula la retención de un bono pagado aparte y cuánto recuperas o debes al declarar según tu tramo real.</p></header>
+  <div class="tool-grid">
+    <label>Bono bruto (USD)<input name="bono" inputmode="decimal" value="2000"></label>
+    <label>Tu tramo federal real (%)<input name="tramo" inputmode="decimal" value="12"></label>
+    <label>Impuesto estatal sobre el bono (%)<input name="est" inputmode="decimal" value="0"></label>
+    <label>Parte que mandas al 401(k) (USD)<input name="k401" inputmode="decimal" value="0"></label>
+  </div>
+  <div class="pl-sum">
+    <div><span>Te llega a la cuenta</span><b data-out="neto">—</b></div>
+    <div><span>Retenido en total</span><b data-out="ret">—</b></div>
+    <div><span>Ajuste al declarar</span><b data-out="ajuste">—</b></div>
+  </div>
+  <table class="pl-tab"><thead><tr><th>Concepto</th><th>Monto</th></tr></thead><tbody data-out="tabla"></tbody></table>
+  <p class="tool-result" data-out="veredicto" aria-live="polite"></p>
+</section>

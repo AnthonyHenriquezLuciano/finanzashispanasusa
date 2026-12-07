@@ -119,6 +119,12 @@ Primero se cobra el deducible pendiente (deducible anual menos lo ya pagado), ha
 
 **No incluye** copagos, prima, servicios fuera de la red, servicios no cubiertos ni deducibles por familia. Usa el monto permitido que aparece en la explicación de beneficios (EOB), no el precio facturado. [Abrir calculadora de gastos médicos](/herramientas/calculadora-gastos-medicos-seguro/). Fuente: [HealthCare.gov, glosario](https://www.healthcare.gov/es/glossary/).
 
+## 14. Bono de fin de año
+
+La retención federal es el 22 % del bono menos lo que mandes al 401(k). Seguro Social (6.2 %) y Medicare (1.45 %) se cobran sobre el bono completo, aunque una parte vaya al 401(k). El impuesto estatal se aplica a la parte gravable con la tasa que escribas. El ajuste al declarar es la retención federal menos (parte gravable × tu tramo real): positivo vuelve en el reembolso, negativo se debe. Ejemplo: bono de $2,000 en el tramo de 12 %, sin impuesto estatal ni 401(k): te llegan $1,407 y recuperas $200 al declarar. Si mandas $1,000 al 401(k), te llegan $627.
+
+**No incluye** el método agregado, el tope anual del Seguro Social, el 0.9 % adicional de Medicare ni la tasa del 37 % para bonos de más de $1 millón. Supone que todo el bono cae en un mismo tramo. [Abrir calculadora de bono](/herramientas/calculadora-bono-de-fin-de-ano/). Fuente: [IRS, Publicación 15](https://www.irs.gov/publications/p15).
+
 ## Cómo detectar un resultado sospechoso
 
 1. Revisa si usaste dólares, porcentajes anuales o moneda local correctamente.

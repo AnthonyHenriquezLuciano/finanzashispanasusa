@@ -73,4 +73,4 @@ Puedes revisar tus reportes gratis en [AnnualCreditReport.com](https://www.annua
 
 ## Si el banco cerró tu tarjeta sin avisar
 
-Pasa con tarjetas que no se usan. No puedes reabrirla en la mayoría de los casos, pero sí puedes pedir que suban el límite de otra tarjeta para compensar el crédito perdido. Para recuperar terreno rápido, revisa cómo [subir tu puntaje de crédito](/como-subir-tu-puntaje-de-credito-rapido/) y calcula tu utilización con la herramienta de esta página.
+Pasa con tarjetas que no se usan. No puedes reabrirla en la mayoría de los casos, pero sí puedes [pedir un aumento de límite](/como-pedir-aumento-de-limite-de-credito/) en otra tarjeta para compensar el crédito perdido. Para recuperar terreno rápido, revisa cómo [subir tu puntaje de crédito](/como-subir-tu-puntaje-de-credito-rapido/) y calcula tu utilización con la herramienta de esta página.

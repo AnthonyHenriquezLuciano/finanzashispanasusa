@@ -65,7 +65,7 @@ Te explicamos cómo hacerlo paso a paso en [cómo leer tu reporte y disputar err
 
 ## 5. Pide un aumento de límite
 
-Un límite más alto baja tu utilización sin pagar nada extra, siempre que no gastes más. Muchos emisores aumentan el límite si llevas 6 a 12 meses pagando a tiempo. Pregunta si la solicitud genera una consulta dura.
+Un límite más alto baja tu utilización sin pagar nada extra, siempre que no gastes más. Muchos emisores aumentan el límite si llevas 6 a 12 meses pagando a tiempo. Pregunta si la solicitud genera una consulta dura. Te explicamos qué datos piden y cuándo esperar en [cómo pedir un aumento de límite de crédito](/como-pedir-aumento-de-limite-de-credito/).
 
 ## 6. Hazte usuario autorizado
 

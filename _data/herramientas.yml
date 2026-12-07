@@ -63,3 +63,8 @@
   titulo: Calculadora de gastos médicos con seguro
   corto: Cuánto te toca pagar de una factura según tu deducible, coaseguro y máximo.
   icono: "✚"
+- slug: calculadora-bono-de-fin-de-ano
+  include: bono
+  titulo: Calculadora de bono de fin de año
+  corto: Cuánto te llega de un bono después de impuestos y cuánto recuperas al declarar.
+  icono: "★"

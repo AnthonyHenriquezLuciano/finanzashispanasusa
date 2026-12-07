@@ -273,6 +273,21 @@
       });
     },
 
+    bono: function (root) {
+      bind(root, function () {
+        var b = val(root, "bono"), tramo = val(root, "tramo") / 100, est = val(root, "est") / 100, k = Math.min(Math.max(0, val(root, "k401")), b), out = $(root, '[data-out="veredicto"]');
+        if (!b) { out.textContent = "Escribe el monto bruto de tu bono."; return; }
+        var gravable = b - k, fed = gravable * 0.22, ss = b * 0.062, med = b * 0.0145, ie = gravable * est, ret = fed + ss + med + ie, neto = b - k - ret, ajuste = fed - gravable * tramo;
+        $(root, '[data-out="neto"]').textContent = usd.format(neto);
+        $(root, '[data-out="ret"]').textContent = usd.format(ret);
+        $(root, '[data-out="ajuste"]').textContent = (ajuste >= 0 ? "+" : "−") + usd.format(Math.abs(ajuste));
+        var filas = [["Bono bruto", b], ["Al 401(k)", k], ["Federal (22 % fijo)", fed], ["Seguro Social (6.2 %)", ss], ["Medicare (1.45 %)", med], ["Estatal", ie], ["<b>Te llega</b>", neto]];
+        $(root, '[data-out="tabla"]').innerHTML = filas.map(function (r) { return "<tr><td>" + r[0] + "</td><td>" + usd.format(r[1]) + "</td></tr>"; }).join("");
+        out.innerHTML = (ajuste > 0.5 ? "Con tu tramo del " + Math.round(tramo * 100) + " %, te retuvieron <b>" + usd.format(ajuste) + "</b> de más de impuesto federal: vuelven en tu reembolso. " : ajuste < -0.5 ? "Tu tramo es mayor que el 22 %: al declarar deberías unos <b>" + usd.format(-ajuste) + "</b> más por este bono. " : "La retención del 22 % coincide con tu tramo: no hay ajuste federal. ") + (k ? "Además, " + usd.format(k) + " quedan ahorrados en tu 401(k). " : "") + "Supone el método de tasa fija; si tu empresa suma el bono al cheque normal, la retención de ese pago puede ser mayor.";
+        track("bono");
+      });
+    },
+
     hipoteca: function (root) {
       bind(root, function () {
         var ing = val(root, "ingreso"), deu = val(root, "deudas"), eng = val(root, "enganche"), tasa = val(root, "tasa"), n = val(root, "plazo") * 12, dti = val(root, "tipo") / 100, tax = val(root, "tax") / 100;
