@@ -101,6 +101,6 @@ Si envías a un país concreto o tuviste un problema con un envío, empieza aqu�
 - [tipo cambio remesas costo real comparar](/tipo-cambio-remesas-costo-real-comparar/)
 - [estafas remesas transferencias internacionales](/estafas-remesas-transferencias-internacionales/)
 
-**Sigue leyendo:** si tu familia está en Guatemala, mira el ejemplo completo de [cómo enviar dinero a Guatemala sin perder quetzales](/enviar-dinero-a-guatemala-desde-estados-unidos/).
+**Sigue leyendo:** si tu familia está en Guatemala, mira el ejemplo completo de [cómo enviar dinero a Guatemala sin perder quetzales](/enviar-dinero-a-guatemala-desde-estados-unidos/). Para El Salvador, donde no hay tipo de cambio, lee [cómo enviar dinero a El Salvador pagando menos](/enviar-dinero-a-el-salvador-desde-estados-unidos/).
 
 Sigue leyendo: [cómo llamar a tu país y pagar menos de celular](/como-pagar-menos-en-tu-plan-de-celular/) con un plan prepago.

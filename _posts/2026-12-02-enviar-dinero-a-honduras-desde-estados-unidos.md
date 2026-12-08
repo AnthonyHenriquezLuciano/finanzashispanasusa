@@ -64,4 +64,4 @@ La empresa debe darte un recibo con la tasa, las comisiones y el monto que llega
 - Ninguna empresa seria llama para pedir un "pago de liberación" del envío.
 - Avisa a tus familiares mayores que nadie de la agencia les pedirá su DNI por teléfono.
 
-Para comparar con otros países de la región, revisa nuestras guías de [envíos a Guatemala](/enviar-dinero-a-guatemala-desde-estados-unidos/) y de [envíos más baratos a Latinoamérica](/como-enviar-dinero-a-latinoamerica-mas-barato/).
+Para comparar con otros países de la región, revisa nuestras guías de [envíos a Guatemala](/enviar-dinero-a-guatemala-desde-estados-unidos/) y de [envíos más baratos a Latinoamérica](/como-enviar-dinero-a-latinoamerica-mas-barato/). Si también mandas a El Salvador, donde se usa el dólar, mira [cómo enviar dinero a El Salvador](/enviar-dinero-a-el-salvador-desde-estados-unidos/).
