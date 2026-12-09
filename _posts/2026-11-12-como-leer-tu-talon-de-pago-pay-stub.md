@@ -67,7 +67,7 @@ Tu empleador paga otro 7.65 % de FICA que no aparece descontado de tu cheque. Si
 2. **Tarifa:** que coincida con lo acordado, incluidos aumentos o diferenciales por turno.
 3. **Horas extra:** para la mayoría de los empleados por hora, más de 40 horas en una semana se pagan a tiempo y medio. El [Departamento de Trabajo](https://www.dol.gov/agencies/whd/flsa) explica la regla.
 4. **Descuentos que no autorizaste.**
-5. **YTD:** al final del año, los totales deben coincidir con tu W-2.
+5. **YTD:** al final del año, los totales deben coincidir con tu W-2; te explicamos cómo comprobarlo en [cómo leer tu formulario W-2](/como-leer-tu-formulario-w2-casilla-por-casilla/).
 
 Si en diciembre recibes un aguinaldo, mira si sale como línea aparte: de eso depende cuánto te retienen. Lo explicamos en [cuánto te descuentan de un bono de fin de año](/bono-de-fin-de-ano-cuanto-te-descuentan-de-impuestos/).
 

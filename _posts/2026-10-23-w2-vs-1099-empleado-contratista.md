@@ -93,4 +93,6 @@ Lee la guía completa de [impuestos para trabajadores independientes](/impuestos
 
 *Fuentes: [IRS — ¿Contratista independiente o empleado?](https://www.irs.gov/es/businesses/small-businesses-self-employed/independent-contractor-self-employed-or-employee), Formularios SS-8 y 8919, [Departamento de Trabajo de EE.UU.](https://www.dol.gov/). Tasas y umbrales sujetos a cambios anuales.*
 
+Si eres empleado, en enero recibirás tu W-2: revisa qué significa cada casilla en [cómo leer tu formulario W-2 y detectar errores](/como-leer-tu-formulario-w2-casilla-por-casilla/).
+
 **Sigue leyendo:** los impuestos de autoempleo también te dan créditos para tu pensión; mira [cómo funciona la jubilación del Seguro Social](/seguro-social-jubilacion-cuanto-recibiras-y-cuando-pedirlo/).
