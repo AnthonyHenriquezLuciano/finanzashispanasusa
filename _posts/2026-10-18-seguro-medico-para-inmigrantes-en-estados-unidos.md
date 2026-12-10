@@ -44,7 +44,7 @@ Si tu empleador ofrece seguro, suele ser la opción más barata porque la empres
 El **Mercado** es donde compras un plan privado con ayuda del gobierno según tus ingresos.
 
 - **Quién califica:** ciudadanos e inmigrantes con presencia legal que viven en EE.UU. y no están en prisión.
-- **Ayuda para la prima:** si cumples los requisitos, podrías obtener un crédito fiscal. **Los ahorros federales adicionales de la etapa de pandemia terminaron el 31 de diciembre de 2025**, por lo que muchos hogares pagan más en 2026. Revisa tus condiciones en [HealthCare.gov](https://www.healthcare.gov/lower-costs/save-on-monthly-premiums/) antes de comparar planes.
+- **Ayuda para la prima:** si cumples los requisitos, podrías obtener un crédito fiscal. **Los ahorros federales adicionales de la etapa de pandemia terminaron el 31 de diciembre de 2025**, por lo que muchos hogares pagan más en 2026. Revisa tus condiciones en [HealthCare.gov](https://www.healthcare.gov/lower-costs/save-on-monthly-premiums/) antes de comparar planes. Ese subsidio se ajusta al declarar según tu ingreso real: lee [cuándo hay que devolver el subsidio de Obamacare](/subsidio-de-obamacare-cuando-hay-que-devolverlo/).
 - **Cuándo inscribirte:** la **inscripción abierta** va normalmente del **1 de noviembre al 15 de enero**. Algunos estados con su propio Mercado tienen fechas distintas.
 - **Dónde:** en [CuidadoDeSalud.gov](https://www.cuidadodesalud.gov/es/) o en el sitio de tu estado. Hay **asistentes gratuitos** (navegadores) que te ayudan en español.
 

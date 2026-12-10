@@ -56,7 +56,7 @@ Si tienes un negocio grande, propiedades de alquiler o una situación complicada
 | Formularios **W-2** | Ingresos como empleado |
 | Formularios **1099** (NEC, K, INT, etc.) | Trabajo independiente, apps de pago, intereses |
 | Registro de ingresos en efectivo y gastos | Si trabajas por tu cuenta |
-| Formulario **1095-A** | Si tuviste seguro del Mercado de salud |
+| Formulario **1095-A** | Si tuviste seguro del Mercado de salud ([cuándo se devuelve el subsidio](/subsidio-de-obamacare-cuando-hay-que-devolverlo/)) |
 | Declaración del año anterior | Referencia |
 | Número de ruta y cuenta bancaria | Recibir el reembolso por depósito directo |
 
