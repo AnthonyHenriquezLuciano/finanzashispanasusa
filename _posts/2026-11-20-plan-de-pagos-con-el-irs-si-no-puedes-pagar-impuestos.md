@@ -57,7 +57,7 @@ La tarjeta le cuesta casi **$934 más**. Solo conviene si se trata de una tarjet
 2. Entra a la solicitud de **Online Payment Agreement** en IRS.gov con tu cuenta verificada.
 3. Elige el plan y la **fecha de pago mensual**; ponla dos o tres días después de que cobras.
 4. Prefiere el **débito automático**: cuesta menos y evita olvidos que cancelan el plan.
-5. Guarda la carta de confirmación. Si te llega un aviso CP14 o CP501, ya sabes de dónde viene.
+5. Guarda la carta de confirmación. Si te llega un aviso CP14 o CP501, ya sabes de dónde viene. Qué significa cada aviso está en [recibí una carta del IRS: qué hacer](/recibi-una-carta-del-irs-que-hacer/).
 
 Si no puedes hacerlo en línea, usa el formulario 9465 junto con la declaración o llama al número que aparece en tu aviso del IRS.
 

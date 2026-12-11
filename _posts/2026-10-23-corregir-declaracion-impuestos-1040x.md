@@ -26,7 +26,7 @@ faq:
 
 | Situación | ¿Usar 1040-X? |
 |---|---|
-| Olvidaste un W-2 o un 1099 | Sí, aunque a veces el IRS te envía primero una carta (CP2000) proponiendo el ajuste. Si la recibes, responde la carta en vez de enmendar. |
+| Olvidaste un W-2 o un 1099 | Sí, aunque a veces el IRS te envía primero una carta (CP2000) proponiendo el ajuste. Si la recibes, responde la carta en vez de enmendar ([cómo responder a una carta del IRS](/recibi-una-carta-del-irs-que-hacer/)). |
 | Pusiste el estado civil equivocado | Sí |
 | Olvidaste reclamar a un hijo o dependiente | Sí |
 | No reclamaste el EITC o el crédito por hijos | Sí |
