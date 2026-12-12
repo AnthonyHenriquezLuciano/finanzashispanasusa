@@ -100,6 +100,7 @@ Una calculadora que solo muestra capital e interés diría $1,830. El costo real
 - Calcular solo con capital e interés.
 - Gastar todo el ahorro en el pago inicial y quedarte sin reserva para emergencias.
 - No preguntar por el impuesto y el seguro reales de esa propiedad concreta.
+- Creer que el pago de una hipoteca fija nunca cambia: la parte de impuestos y seguro sube con el tiempo, como explicamos en [por qué subió el pago de mi hipoteca](/por-que-subio-el-pago-de-mi-hipoteca-escrow/).
 - Subestimar el HOA o no revisar sus finanzas.
 - Comprar muebles o un carro a crédito antes del cierre: puede cambiar tu DTI y tu aprobación.
 

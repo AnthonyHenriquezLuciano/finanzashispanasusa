@@ -69,7 +69,7 @@ El deducible alto le ahorra $280 al año, pero en una reclamación paga $1,500 m
 
 ## Escrow: cómo se paga si tienes hipoteca
 
-Muchos bancos cobran cada mes, junto con la hipoteca, una parte del seguro y del impuesto a la propiedad, y los pagan por ti al vencer. Si la prima sube, tu cuota mensual también sube después del análisis anual del escrow. Te explicamos el costo completo de tener casa en [el costo real de comprar casa](/costo-real-comprar-casa-hipoteca-impuestos-seguro/).
+Muchos bancos cobran cada mes, junto con la hipoteca, una parte del seguro y del impuesto a la propiedad, y los pagan por ti al vencer. Si la prima sube, tu cuota mensual también sube después del [análisis anual del escrow](/por-que-subio-el-pago-de-mi-hipoteca-escrow/). Te explicamos el costo completo de tener casa en [el costo real de comprar casa](/costo-real-comprar-casa-hipoteca-impuestos-seguro/).
 
 ## Antes de que pase algo
 
