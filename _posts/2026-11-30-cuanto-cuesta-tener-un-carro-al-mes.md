@@ -24,7 +24,7 @@ Cuando compras un carro, el vendedor habla del pago mensual. Pero **tener carro 
 
 ## Los gastos que nadie te suma en el concesionario
 
-- **Pago del préstamo o arrendamiento.**
+- **Pago del préstamo o arrendamiento.** Si dudas entre los dos, compara los números en [leasing o financiar un carro](/leasing-o-financiar-un-carro-cual-conviene/).
 - **Seguro:** más alto si el carro está financiado o si eres conductor nuevo.
 - **Gasolina:** millas al mes ÷ millas por galón × precio del galón.
 - **Mantenimiento y reparaciones:** cambios de aceite, llantas, frenos, batería.

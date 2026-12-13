@@ -75,6 +75,7 @@ La cuota de 84 meses parece cómoda, pero pagas unos **$3,100 más** que a 48 me
 - **Extras empaquetados:** garantías extendidas, GAP, protección de pintura. Pueden ser opcionales; pide que los quiten o compáralos fuera.
 - **"Yo-yo financing":** te llevas el carro y días después dicen que el préstamo "no se aprobó" y ofrecen uno peor. No firmes si el financiamiento no está final.
 - **Contrato en inglés sin explicación:** tienes derecho a entender lo que firmas. Pide traducción o llévalo a alguien de confianza.
+- **Te ofrecen un leasing "porque el pago es más bajo":** puede convenir o no según tus millas y cuánto tiempo quieras el carro. Haz la cuenta con [leasing o financiar un carro](/leasing-o-financiar-un-carro-cual-conviene/).
 
 ## Si tienes ITIN o poco historial
 
