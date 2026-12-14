@@ -85,6 +85,8 @@ Solo pagas impuestos sobre la **ganancia**, no sobre todo lo que cobras. Gastos 
 
 > Guarda recibos y anota tus millas cada día. Sin registros, el IRS puede rechazar la deducción.
 
+Si tu trabajo por cuenta propia incluye propinas, como en reparto o belleza, podrías restar parte de ellas de tu impuesto federal; lo explicamos en la [deducción por propinas y horas extra](/deduccion-por-propinas-y-horas-extra-cuanto-ahorras/).
+
 ## Pagos estimados trimestrales
 
 Si esperas deber **$1,000 o más** de impuestos al presentar tu declaración, normalmente debes pagar durante el año con el **Formulario 1040-ES**. Las fechas habituales son:

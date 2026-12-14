@@ -3,7 +3,7 @@ title: "Leasing o financiar un carro: cuál te conviene con números reales"
 description: "Cómo se calcula el pago de un leasing, qué es el valor residual y el money factor, cuánto cuesta frente a un préstamo en tres años y en qué casos el leasing sale caro."
 date: 2026-12-13 07:00:00 -0400
 category: Crédito
-herramienta: prestamo
+herramienta: leasing
 keywords: [leasing o financiar carro, cómo funciona un leasing de carro, money factor, valor residual, lease de carro en español]
 resumen:
 - "En un leasing pagas por el **uso** del carro durante el contrato; al financiar pagas el carro completo y al final es tuyo."
@@ -50,7 +50,7 @@ Sofía, de Riverside, quiere un SUV de **$32,000** y tiene **$2,000** de pago in
 
 **Opción B, préstamo a 60 meses al 7 %:** financia $30,000 y paga **$594.04** al mes. A los 36 meses ha pagado $23,385.29 con el inicial incluido, todavía debe $13,267.85 y el carro vale unos $18,560. Su capital en el carro es de unos **$5,292**, así que su costo neto en esos tres años es de unos **$18,093**.
 
-En tres años las dos opciones cuestan casi lo mismo: el leasing gana en pago mensual ($155 menos) y el préstamo gana por poco en costo total. Pero si Sofía se queda el carro los cinco años, termina de pagarlo y deja de tener cuota, mientras que con leasing estaría empezando otro contrato. Haz la cuenta del préstamo con tus números en la calculadora de esta página.
+En tres años las dos opciones cuestan casi lo mismo: el leasing gana en pago mensual ($155 menos) y el préstamo gana por poco en costo total. Pero si Sofía se queda el carro los cinco años, termina de pagarlo y deja de tener cuota, mientras que con leasing estaría empezando otro contrato. Compara las dos opciones con tus números en la calculadora de leasing o préstamo de esta página.
 
 ## Leasing contra préstamo, punto por punto
 

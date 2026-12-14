@@ -1,0 +1,20 @@
+<section class="tool" data-tool="leasing" aria-labelledby="t-lease">
+  <header class="tool-h"><p class="tool-tag">Calculadora</p><h2 id="t-lease" class="tool-title">¿Leasing o préstamo? Compara el costo real</h2><p>Calcula el pago de un leasing y de un préstamo para el mismo carro, y cuánto te cuesta cada uno al terminar el leasing.</p></header>
+  <div class="tool-grid">
+    <label>Precio negociado del carro (USD)<input name="precio" inputmode="decimal" value="32000"></label>
+    <label>Pago inicial (USD)<input name="inicial" inputmode="decimal" value="2000"></label>
+    <label>Valor residual (% del precio)<input name="residual" inputmode="decimal" value="58"></label>
+    <label>Money factor<input name="mf" inputmode="decimal" value="0.0025"></label>
+    <label>Meses del leasing<input name="meses" inputmode="decimal" value="36"></label>
+    <label>Cargos de apertura y devolución (USD)<input name="cargos" inputmode="decimal" value="1090"></label>
+    <label>Tasa del préstamo (% anual)<input name="tasa" inputmode="decimal" value="7"></label>
+    <label>Plazo del préstamo (meses)<input name="plazo" inputmode="decimal" value="60"></label>
+  </div>
+  <div class="pl-sum">
+    <div><span>Pago del leasing</span><b data-out="pl">—</b></div>
+    <div><span>Pago del préstamo</span><b data-out="pp">—</b></div>
+    <div><span>Diferencia de costo</span><b data-out="dif">—</b></div>
+  </div>
+  <table class="pl-tab"><thead><tr><th>Al terminar el leasing</th><th>Monto</th></tr></thead><tbody data-out="tabla"></tbody></table>
+  <p class="tool-result" data-out="veredicto" aria-live="polite"></p>
+</section>

@@ -68,3 +68,8 @@
   titulo: Calculadora de bono de fin de año
   corto: Cuánto te llega de un bono después de impuestos y cuánto recuperas al declarar.
   icono: "★"
+- slug: calculadora-leasing-o-prestamo-carro
+  include: leasing
+  titulo: Calculadora leasing o préstamo de carro
+  corto: Compara el pago y el costo real de un leasing y de un préstamo para el mismo carro.
+  icono: "⛟"

@@ -288,6 +288,26 @@
       });
     },
 
+    leasing: function (root) {
+      bind(root, function () {
+        var precio = val(root, "precio"), ini = val(root, "inicial"), res = precio * val(root, "residual") / 100, mf = val(root, "mf"), m = val(root, "meses"), cargos = val(root, "cargos"), r = val(root, "tasa") / 1200, n = val(root, "plazo"), out = $(root, '[data-out="veredicto"]');
+        if (!precio || !m || !n || ini >= precio) { out.textContent = "Escribe el precio del carro, un pago inicial menor que el precio y los plazos."; return; }
+        if (mf >= 0.05) mf = mf / 2400;
+        var cap = precio - ini, pl = (cap - res) / m + (cap + res) * mf, costoL = pl * m + ini + cargos;
+        var pp = r ? cap * r / (1 - Math.pow(1 + r, -n)) : cap / n, k = Math.min(m, n);
+        var saldo = r ? cap * Math.pow(1 + r, k) - pp * (Math.pow(1 + r, k) - 1) / r : cap - pp * k;
+        saldo = Math.max(0, saldo);
+        var pagado = pp * k + ini, capital = res - saldo, costoP = pagado - capital, dif = costoL - costoP;
+        $(root, '[data-out="pl"]').textContent = usd.format(pl);
+        $(root, '[data-out="pp"]').textContent = usd.format(pp);
+        $(root, '[data-out="dif"]').textContent = usd.format(Math.abs(dif));
+        var filas = [["Leasing: total pagado", costoL], ["Préstamo: total pagado", pagado], ["Préstamo: lo que aún debes", saldo], ["Préstamo: valor estimado del carro", res], ["<b>Costo neto del préstamo</b>", costoP], ["<b>Costo del leasing</b>", costoL]];
+        $(root, '[data-out="tabla"]').innerHTML = filas.map(function (x) { return "<tr><td>" + x[0] + "</td><td>" + usd.format(x[1]) + "</td></tr>"; }).join("");
+        out.innerHTML = "El money factor equivale a una tasa de <b>" + (Math.round(mf * 24000) / 10) + " %</b> anual. " + (Math.abs(dif) < 300 ? "En " + m + " meses las dos opciones cuestan casi lo mismo; " : dif > 0 ? "En " + m + " meses el préstamo sale <b>" + usd.format(dif) + "</b> más barato; " : "En " + m + " meses el leasing sale <b>" + usd.format(-dif) + "</b> más barato; ") + "el leasing te ahorra " + usd.format(Math.max(0, pp - pl)) + " al mes en pago. Si te quedas el carro más tiempo, el préstamo suele ganar. No incluye impuestos, millas de más ni desgaste.";
+        track("leasing");
+      });
+    },
+
     hipoteca: function (root) {
       bind(root, function () {
         var ing = val(root, "ingreso"), deu = val(root, "deudas"), eng = val(root, "enganche"), tasa = val(root, "tasa"), n = val(root, "plazo") * 12, dti = val(root, "tipo") / 100, tax = val(root, "tax") / 100;

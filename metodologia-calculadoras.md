@@ -125,6 +125,12 @@ La retención federal es el 22 % del bono menos lo que mandes al 401(k). Seguro 
 
 **No incluye** el método agregado, el tope anual del Seguro Social, el 0.9 % adicional de Medicare ni la tasa del 37 % para bonos de más de $1 millón. Supone que todo el bono cae en un mismo tramo. [Abrir calculadora de bono](/herramientas/calculadora-bono-de-fin-de-ano/). Fuente: [IRS, Publicación 15](https://www.irs.gov/publications/p15).
 
+## 15. Leasing o préstamo de carro
+
+Pago del leasing = (precio − inicial − residual) ÷ meses + (precio − inicial + residual) × money factor. Si escribes una tasa en lugar del money factor (por ejemplo 6), se divide entre 2,400. Costo del leasing = pagos + inicial + cargos de apertura y devolución. El préstamo financia precio − inicial con pago fijo; al terminar el plazo del leasing se calcula el saldo pendiente, y el costo neto es lo pagado más el inicial, menos el capital (valor residual − saldo). Ejemplo: carro de $32,000, inicial de $2,000, residual de 58 %, money factor de 0.0025 a 36 meses y $1,090 de cargos: pago de $439.18 y costo de $18,900.40. Préstamo al 7 % a 60 meses: pago de $594.04 y costo neto de unos $18,093 a los 36 meses.
+
+**No incluye** impuestos sobre la venta o el pago, millas de más, desgaste, seguro ni mantenimiento. Supone que el carro valdrá el residual al final. [Abrir calculadora leasing o préstamo](/herramientas/calculadora-leasing-o-prestamo-carro/). Fuente: [Regulación M, arrendamientos al consumidor](https://www.ecfr.gov/current/title-12/chapter-X/part-1013).
+
 ## Cómo detectar un resultado sospechoso
 
 1. Revisa si usaste dólares, porcentajes anuales o moneda local correctamente.
