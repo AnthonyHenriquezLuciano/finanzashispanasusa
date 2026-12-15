@@ -74,7 +74,7 @@ El cálculo es conservador para el inquilino: no supone que invierta los $25,600
 - Aún estás construyendo crédito y la tasa que te ofrecen es alta.
 - Comprar te dejaría sin colchón para emergencias.
 
-Mientras rentas, puedes prepararte: ahorra el enganche en una cuenta de alto rendimiento, sube tu puntaje y busca [programas de ayuda para el pago inicial](/ayuda-pago-inicial-comprar-casa-down-payment/).
+Mientras rentas, puedes prepararte: ahorra el enganche en una cuenta de alto rendimiento, sube tu puntaje y busca [programas de ayuda para el pago inicial](/ayuda-pago-inicial-comprar-casa-down-payment/). Y si tu casero te sube la renta, negocia antes de aceptar: te explicamos cómo en [me subieron la renta, qué puedo hacer](/me-subieron-la-renta-que-puedo-hacer/).
 
 ## Haz tu propio cálculo
 

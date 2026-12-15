@@ -87,6 +87,7 @@ Algunos edificios ofrecen un **seguro de depósito** (pagas una cuota mensual o 
 
 - Si no tienes historial, lee [cómo alquilar un apartamento sin crédito](/como-alquilar-un-apartamento-sin-credito/).
 - Protege tus cosas con un [seguro de inquilino](/seguro-de-inquilino-que-cubre-y-cuanto-cuesta/).
+- Si te avisan un aumento, revisa [qué hacer si te suben la renta](/me-subieron-la-renta-que-puedo-hacer/) antes de decidir si te mudas.
 - Haz tu presupuesto de mudanza con la calculadora de esta página.
 
 *Este artículo es informativo y no sustituye asesoría legal. Las leyes de vivienda cambian; confirma la normativa vigente de tu estado y ciudad.*
