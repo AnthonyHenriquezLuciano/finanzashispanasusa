@@ -107,4 +107,6 @@ Lo mismo con el fondo de emergencia: si te lesionas y no puedes trabajar dos sem
 - **Regalar el tiempo de presupuesto.** Si cotizar te lleva horas, inclúyelo en tu tarifa o cobra la visita y descuéntala si te contratan.
 - **Olvidar los meses flojos.** Si tu trabajo es de temporada, tu tarifa debe cubrir también esos meses; la guía de [presupuesto con ingresos variables](/presupuesto-ingresos-variables-propinas-gig/) explica cómo repartir los buenos meses.
 
+Un último consejo: revisa tu tarifa cada enero, cuando ya tienes las cifras del año que terminó. Compara lo que facturaste, lo que gastaste y las horas que cobraste de verdad con lo que habías calculado. Si cobraste menos horas de las previstas, la tarifa tiene que subir aunque tus gastos sigan iguales.
+
 Para el panorama completo de lo que pagas al IRS como independiente, revisa [impuestos para trabajadores independientes](/impuestos-para-trabajadores-independientes-en-estados-unidos/).
