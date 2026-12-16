@@ -79,7 +79,7 @@ Lee la guía completa de [impuestos para trabajadores independientes](/impuestos
 
 ## Fallos al recibir un 1099
 
-- Aceptar un 1099 por la misma tarifa por hora que un empleado.
+- Aceptar un 1099 por la misma tarifa por hora que un empleado. Calcula tu tarifa mínima con [cuánto cobrar por hora como independiente](/cuanto-cobrar-por-hora-como-trabajador-independiente/).
 - Gastar el dinero de impuestos y descubrir en abril que debes miles de dólares.
 - No guardar recibos de herramientas y materiales.
 - Pensar que si no recibes un formulario no tienes que declarar.

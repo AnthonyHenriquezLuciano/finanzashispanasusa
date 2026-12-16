@@ -69,7 +69,7 @@ Supón que en el año facturas **$40,000** limpiando casas y tienes **$6,000** e
 | Base del impuesto (92.35 %) | $31,399 |
 | Impuesto de trabajo por cuenta propia (15.3 %) | ≈ $4,804 |
 
-A eso se suma el impuesto federal y estatal sobre la renta, que depende de tu situación familiar y deducciones. Por eso la regla práctica es **apartar entre el 25 % y el 30 %** de cada pago.
+A eso se suma el impuesto federal y estatal sobre la renta, que depende de tu situación familiar y deducciones. Por eso la regla práctica es **apartar entre el 25 % y el 30 %** de cada pago. Y por eso tu precio debe incluir esos impuestos: mira [cuánto cobrar por hora](/cuanto-cobrar-por-hora-como-trabajador-independiente/).
 
 ## Gastos que puedes deducir
 
