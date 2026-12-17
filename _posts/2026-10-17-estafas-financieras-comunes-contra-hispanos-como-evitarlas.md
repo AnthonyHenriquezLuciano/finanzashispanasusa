@@ -31,7 +31,7 @@ Si alguien te **presiona para pagar ya**, pide pagos con **tarjetas de regalo, c
 
 ### 1. Falso IRS o "departamento de impuestos"
 
-Te llaman diciendo que debes impuestos y que te arrestarán si no pagas hoy. **El IRS primero envía cartas** y nunca exige tarjetas de regalo. Si dudas, entra a tu cuenta en IRS.gov.
+Te llaman diciendo que debes impuestos y que te arrestarán si no pagas hoy. **El IRS primero envía cartas** y nunca exige tarjetas de regalo. Por qué los estafadores las prefieren, y cómo proteger las que compras, está en [tarjetas de regalo: cargos, vencimiento y estafas](/tarjetas-de-regalo-cargos-vencimiento-y-estafas/). Si dudas, entra a tu cuenta en IRS.gov.
 
 ### 2. Falso agente de inmigración (USCIS o ICE)
 

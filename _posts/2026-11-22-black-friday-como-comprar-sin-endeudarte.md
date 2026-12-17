@@ -56,7 +56,7 @@ Lo mismo pasa con los pagos en cuotas de apps como Klarna o Afterpay: parecen gr
 
 - **Usa tarjeta de crédito, no débito.** Si algo sale mal, puedes disputar el cargo y el dinero en disputa no sale de tu cuenta mientras se investiga.
 - **Entra a la tienda escribiendo tú la dirección**, no desde anuncios en redes sociales con precios demasiado bajos.
-- **Desconfía de quien pide pagar por Zelle, tarjetas de regalo o transferencia** para una compra; las tiendas legítimas no lo hacen.
+- **Desconfía de quien pide pagar por Zelle, tarjetas de regalo o transferencia** para una compra; las tiendas legítimas no lo hacen. Si regalas tarjetas, revisa antes [cómo evitar cargos y tarjetas manipuladas](/tarjetas-de-regalo-cargos-vencimiento-y-estafas/).
 - **Activa alertas** de cada compra en la app de tu banco para notar cargos extraños el mismo día.
 
 La FTC tiene consejos en español para comprar en línea de forma segura en su sitio [consumidor.ftc.gov](https://consumidor.ftc.gov/). Si ya caíste en una, repasa las [estafas financieras más comunes](/estafas-financieras-comunes-contra-hispanos-como-evitarlas/) y qué hacer.
