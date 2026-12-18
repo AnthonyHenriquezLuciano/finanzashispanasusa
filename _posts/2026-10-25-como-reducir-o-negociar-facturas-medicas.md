@@ -96,6 +96,7 @@ Una regla federal de 2025 que buscaba eliminar casi todas las deudas médicas de
 
 - **Ten seguro médico** si puedes. Revisa las opciones en [seguro médico para inmigrantes](/seguro-medico-para-inmigrantes-en-estados-unidos/).
 - **Usa centros de salud comunitarios** para atención que no sea de emergencia.
+- **No olvides los dientes:** un problema dental sin tratar termina en factura grande; compara opciones en [seguro dental: cuánto cuesta y cuándo conviene](/seguro-dental-cuanto-cuesta-y-cuando-conviene/).
 - **Pide un estimado de buena fe** antes de procedimientos programados si no tienes seguro.
 - **Ten un [fondo de emergencia](/fondo-de-emergencia-cuanto-ahorrar-y-donde-guardarlo/)** que cubra al menos tu deducible.
 

@@ -73,7 +73,7 @@ En un año tranquilo, el plan de deducible alto le ahorra **$1,080** en primas y
 
 1. **Aporta por nómina** para ahorrar también el FICA.
 2. **Aporta al menos lo que ponga tu empleador** si te da dinero.
-3. **Guarda todos los recibos médicos.** Puedes reembolsarte gastos de años anteriores, siempre que la HSA ya existiera cuando ocurrieron.
+3. **Guarda todos los recibos médicos y dentales.** Las limpiezas, empastes y coronas también califican; si dudas entre pagar el dentista así o con un plan, lee [seguro dental: cuánto cuesta](/seguro-dental-cuanto-cuesta-y-cuando-conviene/). Puedes reembolsarte gastos de años anteriores, siempre que la HSA ya existiera cuando ocurrieron.
 4. **Invierte el saldo que no necesitas** a corto plazo en fondos de bajo costo; te explicamos cómo en [empezar a invertir con fondos indexados](/como-empezar-a-invertir-con-poco-dinero-fondos-indexados/).
 5. **Después de los 65**, úsala también como una cuenta de retiro.
 
