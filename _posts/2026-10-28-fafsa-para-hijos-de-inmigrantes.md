@@ -105,6 +105,7 @@ Usa la calculadora 50/30/20 de abajo para ver cuánto puede aportar tu familia c
 - **Confundir préstamos con becas** en la carta de ayuda.
 - **Pagar a un "gestor"** para llenar un formulario gratuito. Más sobre esto en [las estafas que buscan a familias inmigrantes](/estafas-financieras-comunes-contra-hispanos-como-evitarlas/).
 - **Asumir que el estatus de los padres descalifica** al estudiante.
+- **Ahorrar a nombre del estudiante** sin saber que esos ahorros cuentan más en la fórmula que los de los padres; compara opciones en [cuenta de ahorro para niños](/cuenta-de-ahorro-para-ninos-opciones/).
 
 ## Lo que tu familia debe recordar
 

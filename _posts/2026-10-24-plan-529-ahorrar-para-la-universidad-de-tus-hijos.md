@@ -100,4 +100,6 @@ Ahorrar para la universidad es importante, pero no debe ir antes que tu propia e
 
 Un plan 529 hace que cada dólar ahorrado para los estudios rinda más. Abre uno cuando tengas tus bases cubiertas, elige un portafolio por edad con costos bajos, automatiza un aporte mensual y pide a la familia que regale aportes en vez de juguetes. Y si tu hijo no estudia, el dinero puede pasar a otro familiar o a una IRA Roth.
 
+Si dudas entre un 529 y una cuenta a nombre de tu hijo, compara las cuatro opciones en [cuenta de ahorro para niños](/cuenta-de-ahorro-para-ninos-opciones/).
+
 **Sigue leyendo:** [FAFSA cuando tus padres no tienen Seguro Social](/fafsa-para-hijos-de-inmigrantes/).
