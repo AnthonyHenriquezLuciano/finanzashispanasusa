@@ -85,7 +85,7 @@ Sin compensación, Miguel habría perdido $7,200 de salario y tendría que pagar
 
 Muchos trabajadores hispanos cobran en efectivo o con un 1099 aunque trabajan como empleados. Si el empleador controla tu horario, tus herramientas y cómo haces el trabajo, podrías ser **empleado** con derecho a compensación aunque te llamen contratista. Lee la diferencia en [W-2 vs. 1099](/w2-vs-1099-empleado-contratista/).
 
-Si de verdad trabajas por tu cuenta, no tienes compensación laboral: considera un seguro de discapacidad y un fondo de emergencia mayor. Lee [impuestos para trabajadores independientes](/impuestos-para-trabajadores-independientes-en-estados-unidos/).
+Si de verdad trabajas por tu cuenta, no tienes compensación laboral: considera un [seguro de discapacidad](/seguro-de-discapacidad-corto-y-largo-plazo/) y un fondo de emergencia mayor. Lee [impuestos para trabajadores independientes](/impuestos-para-trabajadores-independientes-en-estados-unidos/).
 
 ## Protege tus finanzas mientras te recuperas
 

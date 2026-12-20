@@ -121,7 +121,7 @@ Verifica que el agente y la compañía tengan licencia en el departamento de seg
 
 ## Seguro de vida y tu plan financiero
 
-El seguro de vida protege a tu familia si faltas. El [fondo de emergencia](/fondo-de-emergencia-cuanto-ahorrar-y-donde-guardarlo/) la protege de imprevistos del día a día. Y el [seguro médico](/seguro-medico-para-inmigrantes-en-estados-unidos/) evita que una enfermedad se convierta en deuda. Los tres juntos forman la base de unas finanzas seguras.
+El seguro de vida protege a tu familia si faltas. El [fondo de emergencia](/fondo-de-emergencia-cuanto-ahorrar-y-donde-guardarlo/) la protege de imprevistos del día a día. Y el [seguro médico](/seguro-medico-para-inmigrantes-en-estados-unidos/) evita que una enfermedad se convierta en deuda. Los tres juntos forman la base de unas finanzas seguras. Falta un riesgo que muchos olvidan: seguir vivo pero sin poder trabajar. Para eso está el [seguro de discapacidad](/seguro-de-discapacidad-corto-y-largo-plazo/).
 
 ## Cómo conseguir cotizaciones de seguro de vida más económicas
 
