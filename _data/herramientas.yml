@@ -73,3 +73,8 @@
   titulo: Calculadora leasing o préstamo de carro
   corto: Compara el pago y el costo real de un leasing y de un préstamo para el mismo carro.
   icono: "⛟"
+- slug: calculadora-tarifa-por-hora-independiente
+  include: tarifa
+  titulo: Calculadora de tarifa por hora para independientes
+  corto: Cuánto cobrar por hora para cubrir impuestos, gastos y seguro trabajando por tu cuenta.
+  icono: "⏱"

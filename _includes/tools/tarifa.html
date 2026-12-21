@@ -1,0 +1,18 @@
+<section class="tool" data-tool="tarifa" aria-labelledby="t-tarifa">
+  <header class="tool-h"><p class="tool-tag">Calculadora</p><h2 id="t-tarifa" class="tool-title">¿Cuánto cobrar por hora como independiente?</h2><p>Calcula cuánto debes facturar al año y por hora para quedarte con lo que necesitas después de impuestos, gastos y seguro médico.</p></header>
+  <div class="tool-grid">
+    <label>Lo que quieres quedarte limpio al año (USD)<input name="meta" inputmode="decimal" value="45000"></label>
+    <label>Gastos del negocio al año (USD)<input name="gastos" inputmode="decimal" value="6000"></label>
+    <label>Seguro médico al año (USD)<input name="salud" inputmode="decimal" value="3600"></label>
+    <label>Semanas que trabajas al año<input name="semanas" inputmode="decimal" value="49"></label>
+    <label>Horas que cobras por semana<input name="horas" inputmode="decimal" value="30"></label>
+    <label>Impuesto estatal aproximado (%)<input name="est" inputmode="decimal" value="0"></label>
+  </div>
+  <div class="pl-sum">
+    <div><span>Tarifa por hora</span><b data-out="hora">—</b></div>
+    <div><span>Facturación anual</span><b data-out="anual">—</b></div>
+    <div><span>Impuestos estimados</span><b data-out="imp">—</b></div>
+  </div>
+  <table class="pl-tab"><thead><tr><th>Concepto</th><th>Monto</th></tr></thead><tbody data-out="tabla"></tbody></table>
+  <p class="tool-result" data-out="veredicto" aria-live="polite"></p>
+</section>

@@ -3,7 +3,7 @@ title: "Cuánto cobrar por hora como trabajador independiente en EE.UU."
 description: "Cómo calcular tu tarifa por hora si trabajas por tu cuenta: impuestos de autoempleo, gastos, seguro médico y horas que de verdad cobras, con un ejemplo de un pintor."
 date: 2026-12-16 07:00:00 -0400
 category: Impuestos
-herramienta: presupuesto
+herramienta: tarifa
 keywords: [cuánto cobrar por hora, tarifa trabajador independiente, cuánto cobrar como contratista, precio por hora 1099, calcular tarifa por hora]
 resumen:
 - "Como independiente pagas las dos mitades del Seguro Social y Medicare, tus gastos y tu seguro: tu tarifa debe cubrir todo eso."
@@ -75,11 +75,11 @@ Fíjate en que la tarifa no sube en línea recta: cada dólar extra paga más im
 
 ## La fórmula paso a paso
 
-1. **Meta limpia:** lo que necesitas para vivir en un año. Usa tu presupuesto real; si no lo tienes, arma uno con la calculadora de presupuesto de esta página.
+1. **Meta limpia:** lo que necesitas para vivir en un año. Usa tu presupuesto real; si no lo tienes, arma uno con la [calculadora de presupuesto 50/30/20](/herramientas/calculadora-presupuesto-50-30-20/).
 2. **Suma tus gastos del negocio:** herramientas, materiales que no le cobras al cliente, carro, teléfono, seguro de responsabilidad, licencias, software.
 3. **Suma seguro médico y ahorro para el retiro.** Si no los cuentas, terminas sin ellos.
 4. **Agrega los impuestos.** Como regla rápida, aparta entre el 25 % y el 30 % de tu ganancia; después afina con tu declaración real.
-5. **Divide entre tus horas cobrables.**
+5. **Divide entre tus horas cobrables.** La calculadora de tarifa de esta página hace los pasos 3 a 5 por ti.
 6. **Compara con el mercado.** Si tu número queda muy por encima de lo que cobran otros, revisa gastos u horas. Si queda por debajo, estás dejando dinero en la mesa.
 
 ## Cómo presentar tu precio al cliente

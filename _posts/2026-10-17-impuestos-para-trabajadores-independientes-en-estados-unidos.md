@@ -29,7 +29,7 @@ Millones de hispanos en Estados Unidos trabajan por su cuenta: limpieza de casas
 
 Lo eres si cobras por tu trabajo sin ser empleado de quien te paga. Señales típicas:
 
-- Te pagan con un formulario **1099-NEC** o **1099-K** (apps y plataformas de pago), o en efectivo.
+- Te pagan con un formulario **1099-NEC** o **1099-K** (apps y plataformas de pago; mira [cuándo llega el 1099-K](/formulario-1099-k-venmo-paypal-impuestos/)), o en efectivo.
 - Tú decides cómo y cuándo trabajas, y pones tus herramientas.
 - No te retienen impuestos ni Seguro Social del pago.
 

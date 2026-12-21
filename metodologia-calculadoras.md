@@ -131,6 +131,12 @@ Pago del leasing = (precio − inicial − residual) ÷ meses + (precio − inic
 
 **No incluye** impuestos sobre la venta o el pago, millas de más, desgaste, seguro ni mantenimiento. Supone que el carro valdrá el residual al final. [Abrir calculadora leasing o préstamo](/herramientas/calculadora-leasing-o-prestamo-carro/). Fuente: [Regulación M, arrendamientos al consumidor](https://www.ecfr.gov/current/title-12/chapter-X/part-1013).
 
+## 16. Tarifa por hora para independientes
+
+Busca, por aproximaciones sucesivas, la facturación anual que deja la meta neta. Para cada facturación: ganancia = facturación − gastos; impuesto de autoempleo = ganancia × 92.35 % × 15.3 %; ingreso ajustado = ganancia − mitad del impuesto de autoempleo − seguro médico; ingreso gravable = ingreso ajustado − deducción estándar de soltero de 2026 ($16,100) − deducción del 20 % por ingreso de negocio (con su límite); impuesto federal con los tramos de 2026; impuesto estatal = ingreso ajustado × la tasa que escribas. La tarifa es la facturación ÷ (semanas × horas cobradas). Ejemplo: meta de $45,000, gastos de $6,000, seguro de $3,600, 49 semanas de 30 horas y sin impuesto estatal: facturación de unos $66,400 y tarifa de unos $45.17.
+
+**No incluye** créditos fiscales, declaración conjunta, dependientes, el tope del Seguro Social ni aportes de retiro. La deducción del 20 % se aplica de forma simplificada. [Abrir calculadora de tarifa por hora](/herramientas/calculadora-tarifa-por-hora-independiente/). Fuente: [IRS, impuesto de trabajo por cuenta propia](https://www.irs.gov/businesses/small-businesses-self-employed/self-employment-tax-social-security-and-medicare-taxes).
+
 ## Cómo detectar un resultado sospechoso
 
 1. Revisa si usaste dólares, porcentajes anuales o moneda local correctamente.

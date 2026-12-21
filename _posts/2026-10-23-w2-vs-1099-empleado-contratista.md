@@ -34,7 +34,7 @@ faq:
 | Compensación laboral si te lesionas | Depende de la cobertura y ley estatal | Depende de la clasificación real y ley estatal |
 | Seguro de desempleo | Sí | Normalmente no |
 | Beneficios (seguro médico, 401(k), vacaciones) | Frecuentes | No, salvo que los pagues tú |
-| Formulario que recibes en enero | W-2 | 1099-NEC (o 1099-K si cobras por plataformas) |
+| Formulario que recibes en enero | W-2 | 1099-NEC (o [1099-K](/formulario-1099-k-venmo-paypal-impuestos/) si cobras por plataformas) |
 
 ## Cómo se decide si eres empleado o contratista
 

@@ -308,6 +308,29 @@
       });
     },
 
+    tarifa: function (root) {
+      bind(root, function () {
+        var meta = val(root, "meta"), gastos = val(root, "gastos"), salud = val(root, "salud"), horas = val(root, "semanas") * val(root, "horas"), est = val(root, "est") / 100, out = $(root, '[data-out="veredicto"]');
+        if (!meta || !horas) { out.textContent = "Escribe cuánto quieres ganar limpio y las horas que cobras."; return; }
+        var fed = function (x) { x = Math.max(0, x); return 0.10 * Math.min(x, 12400) + 0.12 * Math.max(0, Math.min(x, 50400) - 12400) + 0.22 * Math.max(0, Math.min(x, 105700) - 50400) + 0.24 * Math.max(0, x - 105700); };
+        var calc = function (g) {
+          var gan = g - gastos, se = Math.max(0, gan) * 0.9235 * 0.153, agi = gan - se / 2 - salud, ti0 = agi - 16100;
+          var qbi = Math.max(0, Math.min(0.2 * agi, 0.2 * Math.max(0, ti0))), it = fed(ti0 - qbi), ie = Math.max(0, agi) * est;
+          return { gan: gan, se: se, it: it, ie: ie, neto: gan - se - it - ie - salud };
+        };
+        var lo = 0, hi = (meta + gastos + salud) * 3;
+        for (var i = 0; i < 60; i++) { var m = (lo + hi) / 2; if (calc(m).neto < meta) lo = m; else hi = m; }
+        var r = calc(hi), hora = hi / horas;
+        $(root, '[data-out="hora"]').textContent = usd.format(hora);
+        $(root, '[data-out="anual"]').textContent = usd.format(hi);
+        $(root, '[data-out="imp"]').textContent = usd.format(r.se + r.it + r.ie);
+        var filas = [["Facturación anual", hi], ["Gastos del negocio", gastos], ["Impuesto de autoempleo", r.se], ["Impuesto federal sobre la renta", r.it], ["Impuesto estatal", r.ie], ["Seguro médico", salud], ["<b>Te queda</b>", r.neto]];
+        $(root, '[data-out="tabla"]').innerHTML = filas.map(function (x) { return "<tr><td>" + x[0] + "</td><td>" + usd.format(x[1]) + "</td></tr>"; }).join("");
+        out.innerHTML = "Con " + Math.round(horas).toLocaleString("en-US") + " horas cobradas al año necesitas cobrar <b>" + usd.format(Math.ceil(hora)) + " la hora</b>. Un empleado que gana " + usd.format(meta) + " cobra unos " + usd.format(meta / 2080) + " la hora en 2,080 horas: la diferencia son tus impuestos, gastos, seguro y horas sin cobrar. Supone declaración de soltero con la deducción estándar de 2026; no incluye créditos ni ahorro para el retiro.";
+        track("tarifa");
+      });
+    },
+
     hipoteca: function (root) {
       bind(root, function () {
         var ing = val(root, "ingreso"), deu = val(root, "deudas"), eng = val(root, "enganche"), tasa = val(root, "tasa"), n = val(root, "plazo") * 12, dti = val(root, "tipo") / 100, tax = val(root, "tax") / 100;
