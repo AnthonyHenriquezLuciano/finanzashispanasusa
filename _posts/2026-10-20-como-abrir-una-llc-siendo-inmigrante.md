@@ -124,4 +124,4 @@ Con varios socios, la LLC se declara como sociedad (Formulario 1065). Con gananc
 
 ## Tu LLC en orden desde el primer día
 
-Registra la LLC en tu estado, saca el EIN gratis en el IRS, abre una cuenta bancaria del negocio y aparta dinero para impuestos desde el primer pago. Con eso tu negocio empieza ordenado y protegido. Cuando tengas ingresos estables, considera una [IRA para independientes](/como-ahorrar-para-el-retiro-sin-401k-ira/) para tu retiro.
+Registra la LLC en tu estado, saca el EIN gratis en el IRS, abre una cuenta bancaria del negocio y aparta dinero para impuestos desde el primer pago. Con eso tu negocio empieza ordenado y protegido. Cuando tengas ingresos estables, considera una [IRA para independientes](/como-ahorrar-para-el-retiro-sin-401k-ira/) para tu retiro. Y si necesitas capital para crecer, compara opciones en [préstamo para tu pequeño negocio](/prestamo-para-pequeno-negocio-microcreditos/).
