@@ -50,7 +50,7 @@ Lo mismo pasa con los pagos en cuotas de apps como Klarna o Afterpay: parecen gr
 1. **Revisa el historial de precios:** algunas tiendas suben el precio semanas antes para anunciar un descuento mayor. Las extensiones de navegador y páginas de seguimiento de precios muestran el precio de los últimos meses.
 2. **Compara el modelo exacto:** los modelos hechos "para Black Friday" pueden tener piezas más baratas que el modelo normal con nombre parecido.
 3. **Suma envío e impuestos:** una oferta en línea con envío caro puede salir peor que la de la tienda cercana.
-4. **Lee la política de devoluciones:** en estas fechas algunas tiendas acortan el plazo o cobran por reponer el producto.
+4. **Lee la política de devoluciones:** en estas fechas algunas tiendas acortan el plazo o cobran por reponer el producto. Si ya compraste y quieres devolver, sigue los pasos de [devoluciones después de Navidad](/devoluciones-despues-de-navidad-como-recuperar-tu-dinero/).
 
 ## Pagar en línea sin caer en estafas
 

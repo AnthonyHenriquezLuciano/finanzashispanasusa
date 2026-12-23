@@ -69,6 +69,7 @@ El [CFPB tiene información en español](https://www.consumerfinance.gov/es/) so
 3. **Anota cada fecha de cobro** en el calendario del teléfono el mismo día de la compra.
 4. **Cobra a una tarjeta de débito con colchón** o a una de crédito que pagues completa. Así evitas sobregiros.
 5. **No lo uses para comida, gasolina ni renta.** Si llegas a eso, el problema es el presupuesto, no la forma de pago.
+6. **Si devuelves algo, sigue pagando** hasta que el plan muestre el reembolso; te explicamos por qué en [devoluciones después de Navidad](/devoluciones-despues-de-navidad-como-recuperar-tu-dinero/).
 
 ## Un plan para las compras de fin de año
 
