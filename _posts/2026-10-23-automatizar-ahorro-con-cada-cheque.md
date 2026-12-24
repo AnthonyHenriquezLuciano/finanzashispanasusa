@@ -93,3 +93,5 @@ Si estás ahorrando para gastos que sabes que vendrán (seguro del carro, regalo
 ## Siguiente paso
 
 Calcula con la herramienta de esta página cuánto necesitas en tu fondo de emergencia y en cuántos meses lo alcanzas con la transferencia que acabas de programar. Si aún no tienes presupuesto, empieza por la [regla 50/30/20](/como-hacer-un-presupuesto-mensual-regla-50-30-20/).
+
+Para fijar cuánto ahorrar este año y en qué orden, sigue el plan de [metas financieras para el año nuevo](/metas-financieras-para-el-ano-nuevo-plan-que-funciona/).

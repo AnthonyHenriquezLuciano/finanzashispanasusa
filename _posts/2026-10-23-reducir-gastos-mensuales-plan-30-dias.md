@@ -113,3 +113,5 @@ Antes de cancelar o cambiar un servicio, solicita el precio total y las posibles
 Sigue leyendo: [cómo pagar menos en tu plan de celular](/como-pagar-menos-en-tu-plan-de-celular/), paso a paso y sin perder tu número.
 
 Sigue leyendo: [cómo pagar menos en la factura de luz](/como-pagar-menos-en-la-factura-de-luz/), con ayudas como LIHEAP.
+
+Cuando termines los 30 días, convierte lo que ahorraste en una meta para todo el año con nuestras [metas financieras que sí se cumplen](/metas-financieras-para-el-ano-nuevo-plan-que-funciona/).
