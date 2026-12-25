@@ -57,7 +57,7 @@ Si además envías dinero, compara costos con nuestra guía de [cómo enviar din
 
 ## Lifeline: descuento para ingresos bajos
 
-Lifeline es un programa federal que da un descuento mensual en el servicio de teléfono o internet a hogares con ingresos bajos o que reciben ciertos beneficios, como Medicaid o SNAP. Es un beneficio por hogar, no por persona. La información oficial y la solicitud están en la página de la [FCC sobre Lifeline](https://www.fcc.gov/lifeline-consumers). Cuidado con quien te ofrezca "teléfonos gratis del gobierno" pidiendo pagos o datos bancarios.
+Lifeline es un programa federal que da un descuento mensual en el servicio de teléfono o internet a hogares con ingresos bajos o que reciben ciertos beneficios, como Medicaid o SNAP. Es un beneficio por hogar, no por persona. La información oficial y la solicitud están en la página de la [FCC sobre Lifeline](https://www.fcc.gov/lifeline-consumers). Cuidado con quien te ofrezca "teléfonos gratis del gobierno" pidiendo pagos o datos bancarios. Para recortar también la factura del hogar, mira [cómo pagar menos en el internet de tu casa](/como-pagar-menos-en-internet-en-casa/).
 
 ## Revisa la factura cada año
 

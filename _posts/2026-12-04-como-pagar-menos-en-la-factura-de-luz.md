@@ -62,3 +62,5 @@ La lista completa está en la guía para ahorrar energía de [energy.gov](https:
 - **Programas de la compañía:** muchas tienen descuentos por ingresos y revisiones de eficiencia gratis.
 
 Si las facturas te tienen atrasado en varias cosas a la vez, ordena primero lo esencial con el [plan para reducir gastos en 30 días](/reducir-gastos-mensuales-plan-30-dias/), y si eres inquilino revisa también tus [derechos sobre el depósito y la vivienda](/deposito-seguridad-alquiler-derechos-inquilino/).
+
+Otro servicio que suele bajar con una sola llamada es el de internet: te explicamos cómo en [pagar menos en el internet de casa](/como-pagar-menos-en-internet-en-casa/).
