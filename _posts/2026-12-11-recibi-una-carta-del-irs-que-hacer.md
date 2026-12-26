@@ -47,7 +47,7 @@ Un **CP2000 no es una auditoría ni una factura**. Es una propuesta: el IRS cree
 
 ## El caso de Patricia: un 1099 olvidado
 
-Patricia trabaja de cocinera con W-2 en Dallas y los fines de semana repartió comida con una app. Ganó **$3,000** con la app, pero no recibió el 1099 en papel y no lo incluyó al declarar. Un año después le llega un CP2000.
+Patricia trabaja de cocinera con W-2 en Dallas y los fines de semana repartió comida con una app. Ganó **$3,000** con la app, pero no recibió el 1099 en papel y no lo incluyó al declarar. Un año después le llega un CP2000. Para ver qué ingresos le reportaron a tu nombre antes de responder, puedes [pedir tu transcript del IRS](/como-pedir-tu-transcript-del-irs/).
 
 | Concepto | Cálculo | Monto |
 |---|---|---|

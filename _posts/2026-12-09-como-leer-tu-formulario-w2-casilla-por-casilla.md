@@ -86,7 +86,7 @@ Si tuviste dos o más empleadores en el año, suma la casilla 4 de todos tus W-2
 - **Pídela por escrito** a Recursos Humanos o al encargado de nómina, con una copia del W-2, tu último talón y lo que debería decir.
 - **El empleador corrige con un formulario W-2c**, no con un W-2 nuevo, y envía la copia corregida también a la Administración del Seguro Social.
 - **Si no responde**, llama al IRS a partir de finales de febrero con el nombre, la dirección y el número de identificación (EIN) del empleador, tus fechas de trabajo y un estimado de tu salario y retenciones.
-- **Si se acerca el 15 de abril** y no tienes el W-2 correcto, puedes declarar con el formulario 4852 o pedir una prórroga. Si ya declaraste y luego llega el corregido, se arregla con una [declaración enmendada 1040-X](/corregir-declaracion-impuestos-1040x/).
+- **Si se acerca el 15 de abril** y no tienes el W-2 correcto, puedes declarar con el formulario 4852 o pedir una prórroga. Si perdiste un W-2 de años anteriores, los datos están en el Wage and Income Transcript; te explicamos [cómo pedir tu transcript del IRS gratis](/como-pedir-tu-transcript-del-irs/). Si ya declaraste y luego llega el corregido, se arregla con una [declaración enmendada 1040-X](/corregir-declaracion-impuestos-1040x/).
 
 ## Cuídalo: tu W-2 vale oro para un ladrón
 
