@@ -63,7 +63,7 @@ Si trabajas por tu cuenta, el último pago estimado del año vence a mediados de
 
 - **Registro de millas** del año completo, si usas el carro para trabajar.
 - **Recibos de gastos de negocio** separados por mes.
-- **Comprobantes de cuidado de niños**, con el número de identificación del proveedor.
+- **Comprobantes de cuidado de niños**, con el número de identificación del proveedor. Sirven para el [crédito por cuidado de hijos](/credito-por-cuidado-de-hijos-guarderia-impuestos/).
 - **Tu dirección actualizada** con todos tus empleadores y clientes, para que los W-2 y 1099 lleguen a tiempo.
 
 Pon una carpeta, física o en el teléfono, y mete todo ahí desde hoy. Las reglas y fechas de cada año están en [IRS.gov](https://www.irs.gov/es). Mientras tanto, mueve el ahorro de impuestos a tu presupuesto con la calculadora de esta página.

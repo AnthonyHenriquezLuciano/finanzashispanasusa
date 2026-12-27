@@ -117,3 +117,5 @@ Un reembolso grande es una oportunidad para cambiar tus finanzas:
 Si tus hijos tienen SSN, reclama el Crédito Tributario por Hijos y revisa si calificas al EITC. Si tienen ITIN, **verifica si** califican para el crédito por otros dependientes; no es automático. Declara aunque ganes poco, guarda pruebas de que los niños viven contigo y usa VITA para hacerlo gratis.
 
 **Sigue leyendo:** [cómo ahorrar para la universidad con un plan 529](/plan-529-ahorrar-para-la-universidad-de-tus-hijos/).
+
+Si además pagas guardería para poder trabajar, suma el [crédito por cuidado de hijos y dependientes](/credito-por-cuidado-de-hijos-guarderia-impuestos/).
