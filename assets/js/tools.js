@@ -331,6 +331,34 @@
       });
     },
 
+    guarderia: function (root) {
+      bind(root, function () {
+        var joint = val(root, "estado") === 1, agi = val(root, "agi"), tope = val(root, "hijos") >= 2 ? 6000 : 3000, costo = val(root, "costo");
+        var tramo = val(root, "tramo") / 100, est = val(root, "est") / 100, fsaMax = Math.min(val(root, "fsa"), 7500), out = $(root, '[data-out="veredicto"]');
+        if (!costo) { out.textContent = "Escribe cuánto pagas de guardería o cuidado al año."; return; }
+        var pct = 50 - Math.ceil(Math.max(0, agi - 15000) / 2000); pct = Math.max(35, pct);
+        var lim = joint ? 150000 : 75000, paso = joint ? 4000 : 2000;
+        if (agi > lim) pct = Math.max(20, 35 - Math.ceil((agi - lim) / paso));
+        var tasaFsa = tramo + 0.0765 + est;
+        var conCredito = pct / 100 * Math.min(costo, tope);
+        var f = Math.min(costo, fsaMax), restante = Math.max(0, Math.min(costo - f, tope - f));
+        var ahorroFsa = f * tasaFsa, credResto = pct / 100 * restante, conFsa = ahorroFsa + credResto;
+        $(root, '[data-out="cred"]').textContent = usd.format(conCredito);
+        $(root, '[data-out="fsa"]').textContent = fsaMax ? usd.format(conFsa) : "No disponible";
+        $(root, '[data-out="pct"]').textContent = pct + " %";
+        var filas = [["Gastos que cuentan para el crédito", Math.min(costo, tope)], ["Crédito sin FSA", conCredito]];
+        if (fsaMax) filas.push(["Dinero en la FSA", f], ["Ahorro de impuestos por la FSA", ahorroFsa], ["Crédito sobre lo que queda", credResto]);
+        $(root, '[data-out="tabla"]').innerHTML = filas.map(function (x) { return "<tr><td>" + x[0] + "</td><td>" + usd.format(x[1]) + "</td></tr>"; }).join("");
+        var msg;
+        if (!fsaMax) msg = "Sin FSA, el crédito te ahorra <b>" + usd.format(conCredito) + "</b> al año. ";
+        else if (conCredito >= conFsa) msg = "Te conviene más <b>el crédito</b>: ahorras " + usd.format(conCredito) + " frente a " + usd.format(conFsa) + " con la FSA. ";
+        else msg = "Te conviene más <b>la FSA</b>: ahorras " + usd.format(conFsa) + " frente a " + usd.format(conCredito) + " solo con el crédito. ";
+        msg += "El crédito no es reembolsable: solo se aprovecha si tu impuesto federal, después de otros créditos como el de hijos, es al menos ese monto. Usa las reglas de 2026; no incluye el impuesto estatal sobre el crédito.";
+        out.innerHTML = msg;
+        track("guarderia");
+      });
+    },
+
     hipoteca: function (root) {
       bind(root, function () {
         var ing = val(root, "ingreso"), deu = val(root, "deudas"), eng = val(root, "enganche"), tasa = val(root, "tasa"), n = val(root, "plazo") * 12, dti = val(root, "tipo") / 100, tax = val(root, "tax") / 100;

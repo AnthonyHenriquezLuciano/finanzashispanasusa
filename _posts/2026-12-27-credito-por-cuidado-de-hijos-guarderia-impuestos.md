@@ -3,7 +3,7 @@ title: "Crédito por cuidado de hijos: cuánto te devuelve la guardería en impu
 description: "Cómo funciona el crédito por cuidado de hijos y dependientes desde 2026, quién califica, cuánto puedes recibir y cuándo conviene más la cuenta FSA de tu empleador."
 date: 2026-12-27 07:00:00 -0400
 category: Impuestos
-herramienta: quiz
+herramienta: guarderia
 keywords: [credito por cuidado de hijos, guarderia impuestos, credito por cuidado de dependientes, formulario 2441, fsa cuidado de dependientes]
 resumen:
 - "El crédito cubre un porcentaje de lo que pagas por guardería, niñera o campamento de día para hijos menores de 13 años mientras trabajas."

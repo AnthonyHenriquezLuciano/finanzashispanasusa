@@ -1,0 +1,19 @@
+<section class="tool" data-tool="guarderia" aria-labelledby="t-guarderia">
+  <header class="tool-h"><p class="tool-tag">Calculadora</p><h2 id="t-guarderia" class="tool-title">¿Cuánto te devuelve la guardería en impuestos?</h2><p>Calcula el crédito por cuidado de hijos de 2026 y compáralo con la FSA para cuidado de dependientes de tu empleador.</p></header>
+  <div class="tool-grid">
+    <label>Cómo declaras<select name="estado"><option value="1" selected>Casados en conjunto</option><option value="0">Soltero o cabeza de familia</option></select></label>
+    <label>Ingreso bruto ajustado del hogar (USD)<input name="agi" inputmode="decimal" value="95000"></label>
+    <label>Hijos menores de 13 en cuidado<select name="hijos"><option value="1">1</option><option value="2" selected>2 o más</option></select></label>
+    <label>Lo que pagas de cuidado al año (USD)<input name="costo" inputmode="decimal" value="14000"></label>
+    <label>Tu tramo federal<select name="tramo"><option value="10">10 %</option><option value="12" selected>12 %</option><option value="22">22 %</option><option value="24">24 %</option><option value="32">32 % o más</option></select></label>
+    <label>Impuesto estatal aproximado (%)<input name="est" inputmode="decimal" value="0"></label>
+    <label>FSA de cuidado que ofrece tu empleador (USD, 0 si no hay)<input name="fsa" inputmode="decimal" value="7500"></label>
+  </div>
+  <div class="pl-sum">
+    <div><span>Ahorro con el crédito</span><b data-out="cred">—</b></div>
+    <div><span>Ahorro con la FSA</span><b data-out="fsa">—</b></div>
+    <div><span>Porcentaje del crédito</span><b data-out="pct">—</b></div>
+  </div>
+  <table class="pl-tab"><thead><tr><th>Concepto</th><th>Monto</th></tr></thead><tbody data-out="tabla"></tbody></table>
+  <p class="tool-result" data-out="veredicto" aria-live="polite"></p>
+</section>

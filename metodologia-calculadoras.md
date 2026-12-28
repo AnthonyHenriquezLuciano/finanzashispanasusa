@@ -137,6 +137,12 @@ Busca, por aproximaciones sucesivas, la facturación anual que deja la meta neta
 
 **No incluye** créditos fiscales, declaración conjunta, dependientes, el tope del Seguro Social ni aportes de retiro. La deducción del 20 % se aplica de forma simplificada. [Abrir calculadora de tarifa por hora](/herramientas/calculadora-tarifa-por-hora-independiente/). Fuente: [IRS, impuesto de trabajo por cuenta propia](https://www.irs.gov/businesses/small-businesses-self-employed/self-employment-tax-social-security-and-medicare-taxes).
 
+## 17. Crédito por cuidado de hijos y FSA
+
+Porcentaje del crédito de 2026: 50 % menos un punto por cada $2,000 (o fracción) de ingreso bruto ajustado sobre $15,000, con un mínimo del 35 %; por encima de $75,000 ($150,000 en pareja) baja un punto más por cada $2,000 ($4,000 en pareja), con un mínimo del 20 %. Crédito = porcentaje × el menor entre lo que pagas y el tope ($3,000 por un hijo, $6,000 por dos o más). FSA: aporte = el menor entre lo que pagas y el máximo del empleador (hasta $7,500); ahorro = aporte × (tramo federal + 7.65 % + tasa estatal); el crédito restante se calcula sobre el tope menos el aporte. Ejemplo: pareja con $95,000, dos hijos, $14,000 de guardería, tramo del 12 %, sin impuesto estatal y FSA de $7,500: crédito de $2,100 frente a $1,473.75 con la FSA.
+
+**No incluye** si tu impuesto alcanza para usar todo el crédito (no es reembolsable), créditos estatales, reglas para cónyuges que estudian o tienen discapacidad, ni beneficios de cuidado pagados directamente por el empleador. [Abrir calculadora de crédito por cuidado de hijos](/herramientas/calculadora-credito-cuidado-de-hijos/). Fuente: [IRS, crédito por cuidado de hijos y dependientes](https://www.irs.gov/credits-deductions/individuals/child-and-dependent-care-credit-information).
+
 ## Cómo detectar un resultado sospechoso
 
 1. Revisa si usaste dólares, porcentajes anuales o moneda local correctamente.
