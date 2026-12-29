@@ -94,3 +94,5 @@ El Banco Mundial mide el costo de enviar $200 en su base **Remittance Prices Wor
 **Sigue leyendo:** aplicamos este mismo método con quetzales en [enviar dinero a Guatemala](/enviar-dinero-a-guatemala-desde-estados-unidos/).
 
 Sigue leyendo: [la guía para enviar dinero a Honduras](/enviar-dinero-a-honduras-desde-estados-unidos/), con un ejemplo de tres opciones.
+
+Con soles peruanos, el ejemplo de tres servicios está en [enviar dinero a Perú desde Estados Unidos](/enviar-dinero-a-peru-desde-estados-unidos/).
