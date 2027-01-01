@@ -85,3 +85,5 @@ Declara en línea con depósito directo, rastrea con la herramienta oficial y pl
 ## Verifica el estado en el IRS
 
 La herramienta oficial [¿Dónde está mi reembolso?](https://www.irs.gov/es/refunds/about-wheres-my-refund) permite comprobar declaraciones electrónicas del año actual aproximadamente **24 horas** después del envío y en papel unas **cuatro semanas** después. El sistema pide año, estatus tributario, SSN o ITIN y el monto exacto esperado. **No uses enlaces de mensajes inesperados** que prometen acelerar el reembolso a cambio de datos privados.
+
+Para saber cuándo se abre la temporada y cuándo llegan los primeros reembolsos, revisa el [calendario de impuestos de 2027](/calendario-de-impuestos-2027-fechas-clave/).
