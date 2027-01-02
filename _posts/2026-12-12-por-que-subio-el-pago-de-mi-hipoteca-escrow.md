@@ -70,7 +70,7 @@ Si el faltante es igual o mayor a un mes de escrow, como en este caso, el banco 
 1. **Protesta el avalúo de tu casa.** Casi todos los condados tienen un plazo cada año para impugnar el valor que te asignaron. Compara con casas parecidas de tu zona.
 2. **Pide tus exenciones.** Muchos estados dan una exención por vivienda principal (homestead), y algunos otra para mayores de 65 o veteranos. No se aplican solas: hay que solicitarlas.
 3. **Cotiza otro seguro de vivienda.** Sube el deducible si tienes un fondo de emergencia que lo cubra. Ideas concretas en [cómo pagar menos en el seguro de vivienda](/seguro-de-vivienda-que-cubre-y-como-pagar-menos/).
-4. **Quita el PMI cuando llegues al 20 %** de capital. Pide su cancelación por escrito; por ley se cancela solo al llegar al 22 % según el calendario original.
+4. **Quita el PMI cuando llegues al 20 %** de capital. Pide su cancelación por escrito; por ley se cancela solo al llegar al 22 % según el calendario original. Los pasos están en [PMI: cómo quitarlo antes](/pmi-seguro-hipotecario-como-quitarlo/).
 5. **Revisa errores en la carta.** A veces el banco proyecta una prima de seguro vieja o un impuesto que ya bajó. Pide que rehagan el análisis con las cifras correctas.
 
 ## Escrow e impuestos: el formulario 1098

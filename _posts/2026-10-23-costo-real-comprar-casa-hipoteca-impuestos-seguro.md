@@ -58,7 +58,7 @@ El prestamista lo exige. Su precio depende del estado, el riesgo de huracanes, g
 
 Si das menos del 20 %:
 
-- **Convencional (PMI):** suele costar entre el 0.3 % y el 1.5 % del préstamo al año, según tu crédito y tu pago inicial. Se puede eliminar al llegar al 78 %–80 % del valor original.
+- **Convencional (PMI):** suele costar entre el 0.3 % y el 1.5 % del préstamo al año, según tu crédito y tu pago inicial. Se puede eliminar al llegar al 78 %–80 % del valor original. Te explicamos cómo pedirlo y cuánto ahorras adelantando capital en [cómo quitar el PMI antes](/pmi-seguro-hipotecario-como-quitarlo/).
 - **FHA (MIP):** una prima inicial del 1.75 % (normalmente se suma al préstamo) y una prima anual que hoy ronda el 0.55 % para la mayoría de los préstamos.
 
 ### 5. HOA
